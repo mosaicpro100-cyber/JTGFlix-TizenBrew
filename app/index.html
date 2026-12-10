@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -12,20 +13,43 @@
       text-align: center;
       padding-top: 25vh;
     }
-    a {
-      display: inline-block;
+    button {
       background: #d92332;
       color: white;
-      padding: 16px 30px;
-      text-decoration: none;
+      padding: 18px 35px;
+      border: none;
       border-radius: 8px;
-      font-size: 22px;
+      font-size: 24px;
     }
   </style>
 </head>
 <body>
   <h1>JTGFlix</h1>
-  <p>Select below to open JTGFlix.</p>
-  <a href="https://jtgflix.xyz/">Open JTGFlix</a>
+  <p>Opening JTGFlix...</p>
+  <button id="open">Open JTGFlix</button>
+
+  <script>
+    var target = "https://jtgflix.xyz/";
+
+    function openJTGFlix() {
+      window.location.href = target;
+    }
+
+    document.getElementById("open").onclick = openJTGFlix;
+
+    document.addEventListener("keydown", function(event) {
+      if (
+        event.key === "Enter" ||
+        event.key === " " ||
+        event.keyCode === 13 ||
+        event.keyCode === 23
+      ) {
+        event.preventDefault();
+        openJTGFlix();
+      }
+    });
+
+    setTimeout(openJTGFlix, 2000);
+  </script>
 </body>
 </html>
