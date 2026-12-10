@@ -6,6 +6,5 @@
   "packageType": "app",
   "appName": "JTGFlix",
   "appPath": "app/index.html",
-  "main": "app/index.html",
   "keys": []
 }
