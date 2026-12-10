@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#101010">
+  <title>JTGFlix</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; background: #101010; color: #fff; font-family: Arial, sans-serif; }
+    main { min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 4vw; text-align: center; }
+    h1 { font-size: clamp(32px, 5vw, 64px); margin: 0 0 18px; }
+    p { font-size: clamp(18px, 2vw, 26px); color: #ccc; }
+    a { color: #fff; background: #d92332; padding: 14px 26px; border-radius: 8px; text-decoration: none; font-size: 22px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>JTGFlix</h1>
+    <p>Opening JTGFlix…</p>
+    <a id="open" href="https://jtgflix.xyz/">Open JTGFlix</a>
+  </main>
+  <script>
+    (function () {
+      var target = 'https://jtgflix.xyz/';
+      var link = document.getElementById('open');
+      link.addEventListener('click', function (event) {
+        event.preventDefault();
+        window.location.href = target;
+      });
+      window.setTimeout(function () { window.location.replace(target); }, 900);
+    }());
+  </script>
+</body>
+</html>
