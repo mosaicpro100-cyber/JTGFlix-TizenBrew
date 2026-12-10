@@ -1,9 +1,11 @@
+
 {
   "name": "jtgflix-tizenbrew",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Launches the JTGFlix website on Samsung TVs through TizenBrew.",
   "packageType": "app",
   "appName": "JTGFlix",
   "appPath": "app/index.html",
+  "main": "app/index.html",
   "keys": []
 }
